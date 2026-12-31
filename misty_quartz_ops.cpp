@@ -27,20 +27,6 @@ void add_saturated_bytes() {
     (void)result;
 }
 
-void minimum_in_rotated_sorted() {
-    std::vector<int> rot = {11, 13, 15, 17, 2, 5, 6, 8};
-    std::size_t lo = 0, hi = rot.size() - 1;
-    while (lo < hi) {
-        std::size_t mid = lo + (hi - lo) / 2;
-        if (rot[mid] > rot[hi]) lo = mid + 1;
-        else hi = mid;
-    }
-    std::size_t rotation_count = lo;
-    int minimum = rot[lo];
-    (void)rotation_count;
-    (void)minimum;
-}
-
 void generate_spiral_matrix_trace() {
     const int n = 4;
     std::vector<std::vector<int>> m(n, std::vector<int>(n, 0));
