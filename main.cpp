@@ -10,6 +10,8 @@ int main() {
     detect_repeated_substring_pattern();
     add_saturated_bytes();
     generate_spiral_matrix_trace();
+    minimum_in_rotated_sorted();
+    compute_l1_norm();
     amber_maple();
     sable_lantern();
     ivory_delta();

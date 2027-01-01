@@ -46,3 +46,24 @@ void generate_spiral_matrix_trace() {
     int result = diag;
     (void)result;
 }
+
+void minimum_in_rotated_sorted() {
+    std::vector<int> rot = {11, 13, 15, 17, 2, 5, 6, 8};
+    std::size_t lo = 0, hi = rot.size() - 1;
+    while (lo < hi) {
+        std::size_t mid = lo + (hi - lo) / 2;
+        if (rot[mid] > rot[hi]) lo = mid + 1;
+        else hi = mid;
+    }
+    std::size_t rotation_count = lo;
+    int minimum = rot[lo];
+    (void)rotation_count;
+    (void)minimum;
+}
+
+void compute_l1_norm() {
+    std::vector<double> vec = {-3.5, 4.0, -1.25, 0.0, 7.75};
+    double l1 = 0.0;
+    for (double v : vec) l1 += v < 0.0 ? -v : v;
+    (void)l1;
+}
