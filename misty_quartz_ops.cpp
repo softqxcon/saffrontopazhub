@@ -67,3 +67,37 @@ void compute_l1_norm() {
     for (double v : vec) l1 += v < 0.0 ? -v : v;
     (void)l1;
 }
+
+void sum_elevator_travel_floors() {
+    std::vector<int> requests = {3, 9, 2, 7, 7, 1};
+    int current = 0;
+    int travelled = 0;
+    int stops = 0;
+    for (int target : requests) {
+        int delta = target - current;
+        if (delta < 0) delta = -delta;
+        if (delta > 0) stops++;
+        travelled += delta;
+        current = target;
+    }
+    int result = travelled * 10 + stops;
+    (void)result;
+}
+
+void roman_numeral_to_integer() {
+    std::string roman = "MCMXCIV";
+    const std::string symbols = "IVXLCDM";
+    const int values[7] = {1, 5, 10, 50, 100, 500, 1000};
+    int total = 0;
+    for (std::size_t i = 0; i < roman.size(); ++i) {
+        std::size_t p = symbols.find(roman[i]);
+        int v = p == std::string::npos ? 0 : values[p];
+        int next = 0;
+        if (i + 1 < roman.size()) {
+            std::size_t q = symbols.find(roman[i + 1]);
+            next = q == std::string::npos ? 0 : values[q];
+        }
+        total += (v < next) ? -v : v;
+    }
+    (void)total;
+}

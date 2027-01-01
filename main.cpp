@@ -12,6 +12,8 @@ int main() {
     generate_spiral_matrix_trace();
     minimum_in_rotated_sorted();
     compute_l1_norm();
+    sum_elevator_travel_floors();
+    roman_numeral_to_integer();
     amber_maple();
     sable_lantern();
     ivory_delta();
